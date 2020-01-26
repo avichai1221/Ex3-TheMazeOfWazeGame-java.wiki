@@ -1,4 +1,5 @@
-Welcome to the EX3 wiki!
+Welcome to the EX4 wiki!
+TheMazeOfWazeGame
 
 This project Dealing with the subject directed graphs and contains the classes NodeData, EdgeData, DGraph, Graph_Algo and Graph_GUI. In addition in this project you can actually play a game that implements by class MyGameGUI and even play an automatic game with the help of the auto class In addition, the graph, robots and fruits can be exported to KML file with help of the class KML_Logger.
 
@@ -104,6 +105,12 @@ contains the function:
 The class KML_Logger allows export of the graph, robots and fruits to KML File and displays the Robots movement and eating fruits.
 contains the function: createFile ,write and closeFile.
 
+Note!!
+
+We have upgraded the project and right now the possibility has been added in the automatic game to start from step 0 and slowly move up to the next steps.
+You can also see what is your highlights for each stage and you can see your situation
+in comparison to your frind!
+ with your friends!
 
 ![](https://github.com/talgoldberg/EX3/blob/master/examplePNG.PNG)
 
